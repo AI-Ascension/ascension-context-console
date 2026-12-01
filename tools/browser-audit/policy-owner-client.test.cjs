@@ -160,3 +160,43 @@ test('saved-policy client rejects a response for another run and oversized uploa
   }
   assert.equal(fetchCount, 1, 'oversized uploads must fail before network access');
 });
+
+test('saved-policy client refuses effectful owner responses without retrying', async (t) => {
+  const client = await loadClient();
+  const read = {
+    schema_version: 'ascension.provider-session.policy-owner-view.v1',
+    operation: 'current',
+    value: { run_id: runId, revision: 1, active: null, history: [], proposals: [] },
+    effect_class: 'local_metadata_only',
+    inference_calls: 0,
+    game_effects: 0,
+  };
+
+  for (const [operation, receipt, request] of [
+    ['current', read, () => client.getProviderSessionPolicy(runId, ownerToken)],
+    ['adopt', command('adopt', 2, policyDigest), () =>
+      client.adoptImportedProviderSessionPolicy(runId, ownerToken, policyDigest, 1)],
+  ]) {
+    for (const [field, value] of Object.entries({
+      effect_class: 'provider_inference',
+      inference_calls: 1,
+      game_effects: 1,
+    })) {
+      await t.test(`${operation}: rejects invalid ${field}`, async () => {
+        const originalFetch = globalThis.fetch;
+        let calls = 0;
+        globalThis.fetch = async () => {
+          calls += 1;
+          return response({ ...receipt, [field]: value });
+        };
+        try {
+          await assert.rejects(request(), (error) =>
+            error.status === 502 && error.code === 'invalid_provider_session_policy_response');
+          assert.equal(calls, 1, 'an invalid owner response must not trigger another request');
+        } finally {
+          globalThis.fetch = originalFetch;
+        }
+      });
+    }
+  }
+});
