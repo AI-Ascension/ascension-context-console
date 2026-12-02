@@ -1,0 +1,132 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Inspector and controlled editor for the context an AI decision path receives; it invokes no provider or game.",
+   "icon_sha256": "db016e39c8eebbf19f8084529022ec5cc2e137c2a87f14d4378f0719132ff7aa",
+   "language": "Rust",
+   "license": "MIT",
+   "override_sha256": null,
+   "owner": "AI-Ascension",
+   "repo": "ascension-context-console",
+   "topics": [
+    "ai-agents",
+    "ai-ascension",
+    "context-inspector",
+    "rust",
+    "slay-the-spire-2"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [
+   "generation:docs/images/banner.png",
+   "generation:docs/images/card.svg",
+   "staged:docs/images/banner.png",
+   "staged:docs/images/card.svg"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "3e64931168b7d82834e782c072486aeb91d05de7d7b2f0b6243b9e1dec13b440"
+   },
+   "docs/images/banner.png": {
+    "sha256": "45313609aac0cab1da3290360fe6ad1bfb85847c71d46aa0906d4cbc3a4ee1bb"
+   },
+   "docs/images/card.svg": {
+    "sha256": "18bfb3595438fe00427633668343418c0052efc6ece6c5eb4830b9889abfbb14"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 55499,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      72.2,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Rust"
+    },
+    {
+     "box": [
+      604.2,
+      243.0,
+      122.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Runbooks"
+    },
+    {
+     "box": [
+      739.1,
+      243.0,
+      80.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Tests"
+    }
+   ],
+   "fingerprint": "a61291cd83f9e5e6ccad00f57b5b7ace60ece284df36c9dd318b31277ccfa75b",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1363303312,
+   "scale": 1,
+   "sha256": "45313609aac0cab1da3290360fe6ad1bfb85847c71d46aa0906d4cbc3a4ee1bb",
+   "staged_description": {
+    "live_description_sha256": "46c359f6a6087378c2f8883d91ea240ceb1e6d54295a9cb16e4cc4968bf40a49",
+    "sha256": "0130a34132730cec8ee0a1e9fc0a9b23f10c2ec11c45ee06dcb71f26b2a9acb0",
+    "text": "Read and edit the context supplied to an AI decision path."
+   }
+  },
+  "card.svg": {
+   "bytes": 21473,
+   "fingerprint": "a61291cd83f9e5e6ccad00f57b5b7ace60ece284df36c9dd318b31277ccfa75b",
+   "repository_id": 1363303312,
+   "sha256": "18bfb3595438fe00427633668343418c0052efc6ece6c5eb4830b9889abfbb14",
+   "staged_description": {
+    "live_description_sha256": "46c359f6a6087378c2f8883d91ea240ceb1e6d54295a9cb16e4cc4968bf40a49",
+    "sha256": "0130a34132730cec8ee0a1e9fc0a9b23f10c2ec11c45ee06dcb71f26b2a9acb0",
+    "text": "Read and edit the context supplied to an AI decision path."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "5fe2ff206c899b6573742d2e49c9e00507d74f38cc9e6f8cea568ee3b91235b0",
+  "first_run_at": "2026-11-30T14:27:22Z",
+  "last_changed_at": "2026-11-30T14:27:22Z",
+  "last_run_at": "2026-11-30T14:27:22Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "AI-Ascension/ascension-context-console",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
