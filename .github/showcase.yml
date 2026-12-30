@@ -1,0 +1,3 @@
+chips:
+  key: ["Rust 1.97.1"]
+  attrs: ["No provider calls", "Synthetic fixtures"]
