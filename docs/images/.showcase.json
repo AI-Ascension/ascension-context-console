@@ -1,0 +1,74 @@
+{
+ "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
+ "fingerprint": "426d1874cc8f8d114a535d3cb12384d366dd3471783f86d11b092fb4b0a37157",
+ "inputs": {
+  "description": "Analyze and control the context an AI decision path receives, with no provider or game calls.",
+  "icon_sha256": null,
+  "language": "Rust",
+  "license": "MIT",
+  "override_sha256": "3a7c05a4bd87300d68d6b17bd4460c30ea71cc1524f4b59d38483158f99cf752",
+  "owner": "AI-Ascension",
+  "repo": "ascension-context-console",
+  "topics": [
+   "ai-agents",
+   "ai-ascension",
+   "context-inspector",
+   "rust",
+   "slay-the-spire-2"
+  ],
+  "type": "workspace",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 71602,
+   "chips": [
+    {
+     "box": [
+      520,
+      241.7,
+      120.0,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Rust 1.97.1"
+    },
+    {
+     "box": [
+      652.0,
+      241.7,
+      185.5,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "No provider calls"
+    },
+    {
+     "box": [
+      849.5,
+      241.7,
+      190.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Synthetic fixtures"
+    }
+   ],
+   "fingerprint": "426d1874cc8f8d114a535d3cb12384d366dd3471783f86d11b092fb4b0a37157",
+   "icon_source": "family-wordmark",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1363303312,
+   "scale": 2,
+   "sha256": "ce38b64e9ce44af6dc336f0ec44983a4c6dd6b032e6bacffb84a178251eb76d3"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
